@@ -32,37 +32,34 @@
 .currentbutton {
     color: aliceblue;
     background-color: rgb(6, 176, 165);
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    min-width: 2rem;
+    height: 1.8rem;
+    padding: 0;
     border: solid 1px aliceblue;
     box-shadow: 2px 2px aliceblue;
     border-radius: 6px;
-}
-
-@media (min-width: 1400px) {
-    .currentbutton {
-        width: 2rem;
-        height: 1.6rem;
-        font-weight: bold;
-    }
+    font-weight: bold;
 }
 
 .prevbutton {
     background-color: aliceblue;
     color: rgb(6, 176, 165);
-    min-height: 26px;
-    width: auto;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.8rem;
+    width: 5.2rem;
     padding: 0 8px;
     border: solid 1px rgb(6, 176, 165);
     box-shadow: 2px 2px rgb(6, 176, 165);
     border-radius: 6px;
     margin-left: 10px;
-}
-
-@media (min-width: 1400px) {
-    .prevbutton {
-        width: 4.2rem;
-        height: 1.6rem;
-        font-weight: bold;
-    }
 }
 
 .prevbutton:hover {
@@ -76,21 +73,17 @@
 .nextbutton {
     background-color: aliceblue;
     color: rgb(6, 176, 165);
-    min-height: 26px;
-    width: auto;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.8rem;
+    width: 5.2rem;
     padding: 0 8px;
     border: solid 1px rgb(6, 176, 165);
     box-shadow: 2px 2px rgb(6, 176, 165);
     border-radius: 6px;
     margin-right: 10px;
-}
-
-@media (min-width: 1400px) {
-    .nextbutton {
-        width: 4.5rem;
-        height: 1.6rem;
-        font-weight: bold;
-    }
 }
 
 .nextbutton:hover {
@@ -104,21 +97,17 @@
 .buttonpage {
     background-color: aliceblue;
     color: rgb(6, 176, 165);
-    min-height: 26px;
-    width: auto;
-    min-width: 28px;
-    padding: 0 6px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    min-width: 2rem;
+    height: 1.8rem;
+    padding: 0;
     border: solid 1px rgb(6, 176, 165);
     box-shadow: 2px 2px rgb(6, 176, 165);
     border-radius: 6px;
-}
-
-@media (min-width: 1400px) {
-    .buttonpage {
-        width: 2rem;
-        height: 1.6rem;
-        font-weight: bold;
-    }
 }
 
 .buttonpage:hover {
@@ -126,5 +115,4 @@
     background-color: rgb(6, 176, 165);
     border: solid 1px aliceblue;
     box-shadow: 2px 2px aliceblue;
-    font-weight: bold;
 }
