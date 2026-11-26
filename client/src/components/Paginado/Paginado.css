@@ -7,7 +7,9 @@
     gap: 6px;
     background-color: rgba(0, 0, 0, 0.7);
     border-radius: 12px;
-    width: min(96%, 900px);
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: min(96%, 900px);
     min-height: 40px;
     padding: 6px 8px;
     border: solid 2px white;
@@ -16,7 +18,7 @@
 
 @media (max-width: 500px) {
     .divpages {
-        width: 90%;
+        max-width: 90%;
         padding: 8px;
     }
 
